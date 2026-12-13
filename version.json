@@ -1,7 +1,7 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2",
-    "notes":  "Download visitor records by day, month or year.",
-    "apkUrl":  "https://github.com/eliasuddinx/wccs-visitor-app-updates/releases/download/v1.2/VisitorSignIn.apk",
-    "published":  "2026-12-13T20:15:55Z"
+    "versionCode":  4,
+    "versionName":  "1.3",
+    "notes":  "App renamed to WCCS Sign in; Built by NEURICA LTD.",
+    "apkUrl":  "https://github.com/eliasuddinx/wccs-visitor-app-updates/releases/download/v1.3/VisitorSignIn.apk",
+    "published":  "2026-12-13T20:26:41Z"
 }
